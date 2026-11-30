@@ -1469,3 +1469,57 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="" group-title="Religion" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/dQj8frQr/241260.png",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/CCTV-1_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV1
+http://107.150.60.122/live/cctv1hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/c/ce/CCTV-2_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV2
+http://107.150.60.122/live/cctv2hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/logos/images/7/75/CCTV-3_logo_2001-2010.png/revision/latest/scale-to-width-down/985?cb=20230104104521&path-prefix=vi",CCTV3
+http://107.150.60.122/live/cctv3hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.namu.wiki/i/Wo8J6-ptBDTqdGyat5vrec4EwHlnTXCvzHW6yrEiRO38AWD4Jd3GWHpeos0UGJYyJ4FFTAv291GQgnwjP8LU_A.svg",CCTV4
+http://107.150.60.122/live/cctv4hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/3/33/CCTV-5_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV5
+http://107.150.60.122/live/cctv5hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/9/90/CCTV-5%2B_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV5 PLUS
+http://107.150.60.122/live/cctv5p.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/pVQcqwc1/33471.png",CCTV6
+http://107.150.60.122/live/cctv6.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e8109726-9708-48ac-b7ae-68e564aa6843/df1t98l-7301def1-eabe-4ed4-aa50-d8bf68b178b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lODEwOTcyNi05NzA4LTQ4YWMtYjdhZS02OGU1NjRhYTY4NDMvZGYxdDk4bC03MzAxZGVmMS1lYWJlLTRlZDQtYWE1MC1kOGJmNjhiMTc4YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.C656mFhgMNyNxw4AhUnimL_4BgW7ISXQR14LXMgEtXA",CCTV7
+http://107.150.60.122/live/cctv7.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/4/49/CCTV-8_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV8
+http://107.150.60.122/live/cctv8.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/1/11/CCTV-9_Logo.png?utm_source=zh.wikipedia.org&utm_campaign=index&utm_content=original",CCTV9
+http://107.150.60.122/live/cctv9.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ecd51263-bb0f-4465-af86-f7ed25e58e70/dew5uvg-4e4dff83-b96a-4578-abb2-f091f562e63e.png/v1/fill/w_452,h_226/cctv_10_logo_by_amazingtoludada3000_dew5uvg-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MjI2IiwicGF0aCI6Ii9mL2VjZDUxMjYzLWJiMGYtNDQ2NS1hZjg2LWY3ZWQyNWU1OGU3MC9kZXc1dXZnLTRlNGRmZjgzLWI5NmEtNDU3OC1hYmIyLWYwOTFmNTYyZTYzZS5wbmciLCJ3aWR0aCI6Ijw9NDUyIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.5bcbFiucym9tFcnVCuvhCzaDh0DZzbmi5XsaXIxvFPU",CCTV10
+http://107.150.60.122/live/cctv10.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/66/CCTV_channel_11.svg/250px-CCTV_channel_11.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV11
+http://107.150.60.122/live/cctv11.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.namu.wiki/i/TQuzhQVx38EUjeErYm2DxuzsZYTScHKMQigIhIwJJfoFdvJixxSUGCNI-r-SzTcPLFbPi8Dvbja8CtWzE5xYqQ.svg",CCTV12
+http://107.150.60.122/live/cctv12.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/CCTV-13_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",CCTV13
+http://107.150.60.122/live/cctv13.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/happy-heroes/images/c/c8/CCTV-14_Logo.png/revision/latest?cb=20201002050804",CCTV14
+http://107.150.60.122/live/cctv14hd.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/CCTV_channel_15.svg/250px-CCTV_channel_15.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",CCTV15
+http://107.150.60.122/live/cctv15.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://p4.img.cctvpic.com/photoAlbum/page/performance/img/2022/3/21/1647848501711_626.png",CCTV16
+http://107.150.60.122/live/cctv16.m3u8
+
+#EXTINF:-1 group-title="China Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://dn721904.ca.archive.org/0/items/cctv-17-logo/CCTV-17.png",CCTV17
+http://107.150.60.122/live/cctv17.m3u8
