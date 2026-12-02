@@ -1768,3 +1768,21 @@ https://lb1-live-mv.v2h-cdn.com/hls/ffbd/boomanime/boomanime.m3u8
 
 #EXTINF:-1 tvg-id="DWEnglish.de" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="News Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DW English (1080p)
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/1280px-Cartoon_Network_2010_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Cartoon Network Classic
+https://gateway33.vaughnsoft.net/vl/cnclassic.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2026/06/MixCollage-26-Jun-2026-03-41-PM-141.jpg", Toonami/Adult Swim
+https://gateway33.vaughnsoft.net/vl/bellpeppersandbeef.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://media.tenor.com/g2oE06BWsr8AAAAm/retro-nolgastic.webp",Nicktoon Network 
+https://gateway33.vaughnsoft.net/vl/nnretro.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nick_Rewind_logo.svg/1280px-Nick_Rewind_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Nick Rewind (Retro nick)
+https://gateway33.vaughnsoft.net/vl/retronick.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nick_Rewind_logo.svg/1280px-Nick_Rewind_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Nick Rewind (Nick Classic)
+https://gateway33.vaughnsoft.net/vl/nickpicks.m3u8
+
+#EXTINF:-1 group-title="World TV | Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/Boomerang_tv_logo_%282000-2004%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", Boomerang Classic 
+https://gateway33.vaughnsoft.net/vl/jpuffle5.m3u8
