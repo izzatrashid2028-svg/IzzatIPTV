@@ -2021,7 +2021,7 @@ http://tv.cloudcdn.me/live.ts?channelId=78824&uid=1904&deviceMac=00:1A:79:4C:9A:
 #EXTINF:-1 tvg-id="MixHollywood.eg@SD" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Mix Hollywood (1080p)
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 
-#EXTINF:-1 group-title="Pop-Up Astro Free Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/vmc5pBtN/1790740209244.jpg",Pokemon Ch 121
+#EXTINF:-1 group-title="Astro Pop-Up Free Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/vmc5pBtN/1790740209244.jpg",Pokemon Ch 121
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b496d58ec67857a85c477d1237a3f810:09f730f2ad74000cfebb51becb6ca809
 #KODIPROP:inputstreamaddon=inputstream.adaptive
