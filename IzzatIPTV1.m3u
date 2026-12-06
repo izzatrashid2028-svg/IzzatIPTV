@@ -1736,9 +1736,6 @@ http://202.150.172.59/VTVHD/index.m3u8
 #EXTINF:-1 tvg-id="auto.kawanua.tv" group-title="TV Daerah" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SscDDPQk/35569.png",Nusantara TV 
 http://khano.nng.cloudns.us/live/m3u8/id/378a642ff00fed9.m3u8
 
-#EXTINF:-1 tvg-id="auto.kawanua.tv" group-title="TV Daerah" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SscDDPQk/35569.png",Nusantara TV 
-http://khano.nng.cloudns.us/live/m3u8/id/378a642ff00fed9.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aKmRvdb.png" group-title="TV Daerah" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", Garuda TV
 #EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8
