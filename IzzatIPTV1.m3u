@@ -2256,3 +2256,15 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/m
 
 #EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/m/totalmusic.png",Total Music
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://cartooncartoons.thatsoretro.com/logo",Cartoon Cartoon Network Retro
+https://cartooncartoons.thatsoretro.com/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SRs5QYRh/12259-removebg-preview.png",Retro Blast (Cartoon Network)
+https://retroblast.tv/hls/0/stream.m3u8?cachebust=f224d41f
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SNC2C2tR/download-2023-03-17-T214110-590.jpg", Toonami AfterMath East (Cartoon Network+Toonami)
+http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SNC2C2tR/download-2023-03-17-T214110-590.jpg", Toonami AfterMath Pasific (Cartoon Network+Boomerang)
+http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
