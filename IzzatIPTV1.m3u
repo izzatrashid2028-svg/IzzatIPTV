@@ -1,6 +1,7 @@
 #EXTM3U
 #EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, pg.xml, https://www.open-epg.com/files/malaysia2.xml, https://github.com/AqFad2811/epg/raw/main/unifitv.xml, https://walpak1.github.io/epg/my.xml" , https://epg.locomotiontv.com/guia.xml
 
+
 #EXTINF:-1 group-title="Astro Pop Up Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/vmc5pBtN/1790740209244.jpg",Pokemon Ch 121
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b496d58ec67857a85c477d1237a3f810:09f730f2ad74000cfebb51becb6ca809
