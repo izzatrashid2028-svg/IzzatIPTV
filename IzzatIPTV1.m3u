@@ -2124,3 +2124,23 @@ https://dethich.pw/vtv10/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BGBn0uW.jpeg" tvg-id="itzplay.id" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ANTV (Vision Plus Feed)
 http://013tv.com:8080/F33848/cbd9779b/165072
+
+#EXTINF:-1 tvg-id="VirginOne.ie" group-title="Virgin Media Ireland" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://raw.githubusercontent.com/Shuggy999/channellogos/main/VirginMediaOne.png",Virgin Media One
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8a4852ca631e42e553cf53ad6150f7b0:f1e3f39d41614993ac5c5353f6e58d1c
+https://live-virginmedia.simplestreamcdn.com/out/v1/636bbabe78a242b1bd65fd915574b9c1/index.mpd
+
+#EXTINF:-1 tvg-id="VirginTwo.ie" group-title="Virgin Media Ireland" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://raw.githubusercontent.com/Shuggy999/channellogos/main/VirginMediaTwo.png",Virgin Media Two
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6c4ef154df2f1c07704f4ffae4005be6:294e0a27e76c43aeb16c2b71fc201cfb
+https://live-virginmedia.simplestreamcdn.com/out/v1/376321a2e3cc434baf3805af05a9aaac/index.mpd
+
+#EXTINF:-1 tvg-id="VirginThree.ie" group-title="Virgin Media Ireland" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://raw.githubusercontent.com/Shuggy999/channellogos/main/VirginMediaThree.png",Virgin Media Three
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b10708238b2fe95e0080fe17c28d88fb:1afd6317f3b44772aa2463e1ea1f7d42
+https://live-virginmedia.simplestreamcdn.com/out/v1/426d7a9e942b4f64917d66940bd3b147/index.mpd
+
+#EXTINF:-1 tvg-id="VirginMediaFour.ie" group-title="Virgin Media Ireland" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://raw.githubusercontent.com/Shuggy999/channellogos/main/VirginMediaFour.png",Virgin Media Four
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bdcf25ad46d7907c35832964b836a4bd:9edd4350307b4405b132ff97816d81e9
+https://live-virginmedia.simplestreamcdn.com/out/v1/bb744b243afb44eabcc56d002c36cafd/index.mpd
