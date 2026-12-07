@@ -2115,3 +2115,6 @@ https://dethich.pw/vtv9/index.m3u8
 
 #EXTINF:-1 tvg-id="VTV10.vn@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/VTV10_logo_2026.png/960px-VTV10_logo_2026.png" group-title="VTV VIETNAM" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",VTV10 (720p)
 https://dethich.pw/vtv10/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BGBn0uW.jpeg" tvg-id="itzplay.id" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ANTV (Vision Plus Feed)
+http://013tv.com:8080/F33848/cbd9779b/165072
