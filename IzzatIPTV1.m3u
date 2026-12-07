@@ -2153,3 +2153,106 @@ https://live-virginmedia.simplestreamcdn.com/out/v1/426d7a9e942b4f64917d66940bd3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bdcf25ad46d7907c35832964b836a4bd:9edd4350307b4405b132ff97816d81e9
 https://live-virginmedia.simplestreamcdn.com/out/v1/bb744b243afb44eabcc56d002c36cafd/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BGBn0uW.jpeg" tvg-id="itzplay.id" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ANTV (Vision Plus Feed)
+http://013tv.com:8080/F33848/cbd9779b/165072
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/63cqp2LL/447323.png", Vintage Music (Costa Rica)
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/b/deluxe-music.png", Deluxe Music 
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="RetromusicaTelevision.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Retromusica Television (720p)
+https://vdochile.com:3864/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="RetroPlus2.cl@SD" tvg-logo="https://i.imgur.com/5G5kian.png" http-referrer="https://retroplustv.com/" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Retro Plus 2 (720p)
+#EXTVLCOPT:http-referrer=https://retroplustv.com/
+https://tls-cl.cdnz.cl/retroplustvuno/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RewindTV.cl@SD" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Rewind TV (1080p)
+https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Vevo2K.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo 2K (1080p)
+https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
+
+#EXTINF:-1 tvg-id="Vevo70s.us@SD" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo '70s (1080p)
+https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
+
+#EXTINF:-1 tvg-id="Vevo80s.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo '80s (1080p)
+https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+
+#EXTINF:-1 tvg-id="Vevo90s.us@SD" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo '90s (1080p)
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+
+#EXTINF:-1 tvg-id="VevoCountry.us@SD" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo Country
+https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+
+#EXTINF:-1 tvg-id="VevoHipHop.us@SD" tvg-logo="https://i.imgur.com/Lbc9cYw.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo Hip Hop (1080p)
+https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8
+
+#EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo Latino (1080p)
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VevoPop.us@SD" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo Pop (1080p)
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VevoRB.us@SD" tvg-logo="https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/featuredImage.jpg" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo R&B (1080p)
+https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
+
+#EXTINF:-1 tvg-id="VevoRetroRock.us@SD" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo Retro Rock (1080p)
+https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+
+#EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us@SD" tvg-logo="https://i.imgur.com/owUXUih.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Vevo True School Hip-Hop
+https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+
+#EXTINF:-1 tvg-id="773721" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='13362956'&EntityType='Item'&EntityId='773721'&Width=264&Height=250" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",THAT'S 80S
+https://tglmp02.akamaized.net/out/v1/14873c294e324266884858b6ed436380/manifest.mpd
+
+#EXTINF:-1 tvg-id="773723" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='13362982'&EntityType='Item'&EntityId='773723'&Width=205&Height=250" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",THAT'S 70S
+https://tglmp02.akamaized.net/out/v1/d2156f18b3c34252b14c044ec9ca8f38/manifest.mpd
+
+#EXTINF:-1 tvg-id="773722" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='13362968'&EntityType='Item'&EntityId='773722'&Width=304&Height=250" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",THAT'S ROCK
+https://tglmp01.akamaized.net/out/v1/6dd50c19c7fc4875a9e76739750112a3/manifest.mpd
+
+#EXTINF:-1 tvg-id="NOW 90s" tvg-name="NOW 90s" tvg-logo="https://i.postimg.cc/MZ7zKww8/482269.png" group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", That's 90s 00's
+https://amg01076-amg01076c19-mytvsuper-apac-7915.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-mytvsuperapac/playlist.m3u8?ads.did=&ads.dnt=0&ads.us_privacy=0&ads.app_domain=&ads.app_name=myTV%20SUPER
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/b/music-box-classic.png",Music Box Classic
+http://88.212.15.19/live/mb_classic/index.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/4/4f/Music_Box_Dance_%282025-.n.v.%29.png/revision/latest?cb=20251123200148", Music Box Dance
+http://88.212.15.19/live/mb_dance/index.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/6c/Music_Box_Hits_%282025-.n.v.%29.png/revision/latest/thumbnail/width/360/height/360?cb=20251123200157", Music Box Hits
+http://88.212.15.19/live/mb_hits/index.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Music_Box_Sexy_2025.svg/revision/latest/scale-to-width-down/300?cb=20251114212456",Music Box Sexy
+http://88.212.15.19/live/mb_sexy/index.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.imgur.com/nrWNyLc.jpg",Óčko Gold
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/T1S1RPXm/327428.png",Retro Music Visual Radio
+https://lbgo.bozztv.com/ssh101/ssh101/506retromusictv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/130FKpQq/327435.png",VEVO 80's
+https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/v8pXqLJM/photo.png",XITE 80s Flashback
+https://d1n314cytqn9r3.cloudfront.net/XITE_80s_Flashback.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/b/totalmusic-80s.png",Total Music 80s
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/m/totalmusic-2000s.png",Total Music 00s
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/m/totalmusic-concerts.png",Total Music Concerts
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/m/totalmusic-dance.png",Total Music Dance
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://www.itizaps.net/zapper/logo/m/totalmusic.png",Total Music
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
