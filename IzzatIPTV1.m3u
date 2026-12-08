@@ -2333,3 +2333,12 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png" group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Trans TV HD (720p)
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Spacetoon Arabic
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://cartooncartoons.thatsoretro.com/logo",Cartoon Cartoon Network Retro
+https://cartooncartoons.thatsoretro.com/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="Nostalgia Kids Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/SRs5QYRh/12259-removebg-preview.png",Retro Blast (Cartoon Network)
+https://retroblast.tv/hls/0/stream.m3u8?cachebust=f224d41f
