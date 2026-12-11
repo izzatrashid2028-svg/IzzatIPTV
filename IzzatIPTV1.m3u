@@ -2461,3 +2461,6 @@ https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tyXIHlj.png" group-title="News Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
+
+#EXTINF:-1 group-title="Hong Kong & Macau" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",Viu TV
+https://php.jdshipin.com/TVOD/iptv.php?id=viutv
