@@ -2455,3 +2455,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eec
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f494797bdec4203aed785cc18901e5e:784c3fabbb87e741d7a4dcf13d03bc35
 https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-max/b628d2bbaee0431a17859963edf2975f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tyXIHlj.png" group-title="News" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",RT News
+https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tyXIHlj.png" group-title="News Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",RT News
+https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
