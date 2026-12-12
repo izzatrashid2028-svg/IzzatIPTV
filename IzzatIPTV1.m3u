@@ -2539,3 +2539,27 @@ https://zjarr.future.al/hls/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=505616380de706936e493fdd1c25d0b6:5b313f49c63c682236eab3357400e216
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd
+
+#EXTINF:-1 group-title="Korean/Japan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/9fjJLtMq/355246.png",MNET KOREAN
+https://backup.760515.xyz/playlist/Mnet-playlist.m3u8
+
+#EXTINF:-1 group-title="Korean/Japan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC.png",JTBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+https://backup.760515.xyz/playlist/JTBC-playlist.m3u8
+
+#EXTINF:-1 group-title="Korean/Japan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://faagffxa6sskln.github.io/liveTving/ChannelLogo/JTBC2.png",JTBC 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
+
+#EXTINF:-1 group-title="Korean/Japan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://faagffxa6sskln.github.io/liveTving/ChannelLogo/MBC.png",MBC KOREAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+https://stream.chmbc.co.kr/TV/myStream/chunklist_w641999880.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Viutv6" group-title="Hong Kong & Macau" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/nhrVL5cr/369761.png",Viutv6
+http://120.234.44.98:18180/TV00000000000000000084@HHZT
+
+#EXTINF:-1 tvg-id="" tvg-name="Tvb jade" group-title="Hong Kong & Macau" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-128,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/203_144.png",Tvb jade
+http://120.234.44.98:18180/TV00000000000000000032@HHZT
+
+#EXTINF:-1 tvg-id="" tvg-name="Tvb pearl" group-title="Hong Kong & Macau" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/0/0a/Logo_of_TVB_Pearl.png/revision/latest/thumbnail/width/360/height/360?cb=20240824154116",Tvb pearl
+http://120.234.44.98:18180/TV00000000000000000035@HHZT
