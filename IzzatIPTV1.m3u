@@ -2563,3 +2563,6 @@ http://120.234.44.98:18180/TV00000000000000000032@HHZT
 
 #EXTINF:-1 tvg-id="" tvg-name="Tvb pearl" group-title="Hong Kong & Macau" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/0/0a/Logo_of_TVB_Pearl.png/revision/latest/thumbnail/width/360/height/360?cb=20240824154116",Tvb pearl
 http://120.234.44.98:18180/TV00000000000000000035@HHZT
+
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="MBC/OSN/ROTANA" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
