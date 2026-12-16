@@ -2623,3 +2623,6 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
 #EXTINF:-1 tvg-id="ColorsMENA.in@HD" tvg-logo="https://i.imgur.com/LjNFTdC.png" group-title="YuppTV" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Colors MENA HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="SKY GO UK | Entertainment" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DMAX (UK Feed)
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
