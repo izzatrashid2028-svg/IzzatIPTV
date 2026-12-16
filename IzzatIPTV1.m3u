@@ -1981,12 +1981,12 @@ https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
 #EXTINF:-1 group-title="Indian Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/dkwtue.png",Isai Uruvi 
 https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
 
-#EXTINF:-1 group-title="World TV | Sling TV | Entertainment&Variety" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/USA_Network_2020.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", USA Network HD
+#EXTINF:-1 group-title="Sling TV | Entertainment&Variety" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/USA_Network_2020.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", USA Network HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
 https://vi-cache01.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
 
-#EXTINF:-1 group-title="World TV | Sling TV | Kids" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/250px-Boomerang_2014_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",Boomerang East
+#EXTINF:-1 group-title="Sling TV | Kids" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/250px-Boomerang_2014_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",Boomerang East
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2f84f42aa2e12280d00cf9036c64b316:3417a54aa612d71b68d7117da2e634f2
 https://vi-cache02.atnicdn.com/live/edsche/viya_boomerang/dash/viya_boomerang.mpd
@@ -2614,3 +2614,9 @@ https://freem3u.xyz/api/live/play.m3u8?vid=20
 
 #EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.imgur.com/PozF9MT.png",1Music Russian 
 http://hz1.teleport.cc/HLS/HD.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="OSN/MBC/ROTANA" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United States",Animal Planet (Middle East & North Africa Feed)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Sling TV | Knowledge" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United States",Animal Planet (United States) (720p)
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
