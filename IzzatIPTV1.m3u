@@ -2626,3 +2626,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="SKY GO UK | Entertainment" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DMAX (UK Feed)
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="News" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Euronews English HD
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="News Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Euronews English HD
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
