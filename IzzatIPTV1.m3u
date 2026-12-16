@@ -2609,16 +2609,16 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="BEIN MEDIA GROUP" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",beIN Sports Xtra 2 (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="AnNinhTV.vn@HD" group-title="Vietnam" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" group-title="Vietnam",An Ninh TV HD (1080p)
+#EXTINF:-1 tvg-id="AnNinhTV.vn@HD" group-title="Vietnam" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 
 #EXTINF:-1 group-title="Music Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.imgur.com/PozF9MT.png",1Music Russian 
 http://hz1.teleport.cc/HLS/HD.m3u8
 
-#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="OSN/MBC/ROTANA" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United States",Animal Planet (Middle East & North Africa Feed)
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="OSN/MBC/ROTANA" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet (Middle East & North Africa Feed)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Sling TV | Knowledge" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United States",Animal Planet (United States) (720p)
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Sling TV | Knowledge" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet (United States) (720p)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
 #EXTINF:-1 tvg-id="ColorsMENA.in@HD" tvg-logo="https://i.imgur.com/LjNFTdC.png" group-title="YuppTV" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Colors MENA HD (720p)
