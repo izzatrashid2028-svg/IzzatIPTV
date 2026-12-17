@@ -2824,3 +2824,9 @@ https://n11.rcs.revma.com/nzgauqq1v7zuv
 
 #EXTINF:-1 tvg-id="Kool101.my" tvg-name="Kool 101 FM" group-title="RADIO MALAYSIA" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-my/kool-101.png",Kool 101 FM
 https://stream-us.rcs.revma.com/3930238mtd3vv
+
+#EXTINF:-1 group-title="Anime Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png", Anime Lemonade by Animax Dubbed (Funimation/Toei Animation)
+https://gateway33.vaughnsoft.net/vl/animelemonade.m3u8
+
+#EXTINF:-1 group-title="Anime Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png", Haunted Cut by Animax Dubbed (Funimation/Ocean Dub)
+https://gateway33.vaughnsoft.net/vl/hauntedcut.m3u8
