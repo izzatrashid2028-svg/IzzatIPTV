@@ -1,7 +1,6 @@
 #EXTM3U
 #EXTM3U url-tvg="https://github.com/v-epg/as-epg/raw/main/astro_epg.xml, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, pg.xml, https://www.open-epg.com/files/malaysia2.xml, https://github.com/AqFad2811/epg/raw/main/unifitv.xml, https://walpak1.github.io/epg/my.xml" , https://epg.locomotiontv.com/guia.xml
 
-
 #EXTINF:-1 group-title="Astro Pop Up Channel" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/vmc5pBtN/1790740209244.jpg",Pokemon Ch 121
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b496d58ec67857a85c477d1237a3f810:09f730f2ad74000cfebb51becb6ca809
@@ -2837,5 +2836,5 @@ https://jmp2.uk/plu-6a4fda4538f47f0af402bdb0.m3u8
 #EXTINF:-1 channel-id="6a3c5fa46276c42ac6726b27-us" tvg-id="6a3c5fa46276c42ac6726b27" tvg-chno="4032" tvg-name="Big A Anime" tvg-logo="https://images.pluto.tv/channels/6a3c5fa46276c42ac6726b27/colorLogoPNG_1785178474278.png" group-title="Anime Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Big A Anime
 https://jmp2.uk/plu-6a3c5fa46276c42ac6726b27.m3u8
 
-#EXTINF:-1 group-title="Airtel TV | Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/d0tPCDWS/54208.png",Sony Pix HD 
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="Airtel TV | Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/d0tPCDWS/54208.png",Sony Pix HD 
 https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/SonyPixHD.m3u8
