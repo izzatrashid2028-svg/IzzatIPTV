@@ -580,7 +580,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd
 #EXTINF:-1 tvg-id="309"  tvg-name="Celestial Movies" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Celestial_HD_v1.png",Celestial Movies HD
 http://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd
 
-#EXTINF:-1 tvg-id="Thrill.id" tvg-name="Thrill" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://mimipipi22.github.io/logo/movies/thrill.jpg" group-title="MOVIES",THRILL 🇵🇭 (CVG)
+#EXTINF:-1 tvg-id="Thrill.id" tvg-name="Thrill" group-title="Movies" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://mimipipi22.github.io/logo/movies/thrill.jpg",THRILL 🇵🇭 (CVG)
 http://136.239.158.10:6610/001/2/ch00000090990000001253/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20TsXah2%2FZLFNNIdWrVrXDMAq7M3KTlp1dzcZcVVxlNmQdsyK4TH4mOENKJ45mwOyS0g%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001563&contentid=ch00000000000000001563&videoid=ch00000090990000001253&recommendtype=0&userid=1158498506531&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=EZ3GLGN6GRKXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO&IASHttpSessionId=RR20446720260101155240169312&ispcode=55
 
 #EXTINF:-1 tvg-id="NHK" group-title="News" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272",399 NHK World Japan
