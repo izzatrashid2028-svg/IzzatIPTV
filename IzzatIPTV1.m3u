@@ -3127,3 +3127,11 @@ https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
 #EXTINF:-1 group-title="Indian Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png"  tvg-logo="https://i.postimg.cc/h4Tn4YBf/438716.png",V Tamil HD 
 https://app.ashokadigital.net/app/89c09acf/index.m3u8
 
+#EXTINF:-1 tvg-id="astro401" group-title="YuppTV" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/3xLDtxZM/59646.png",Zee TV HD APAC TV (English Subs)
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="astro401" group-title="Indian Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/3xLDtxZM/59646.png",Zee TV HD APAC TV (English Subs)
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="astro401" group-title="Indian" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/3xLDtxZM/59646.png",Zee TV HD APAC TV (English Subs)
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
