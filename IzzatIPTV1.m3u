@@ -3135,3 +3135,24 @@ https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="astro401" group-title="Indian" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/3xLDtxZM/59646.png",Zee TV HD APAC TV (English Subs)
 https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Indian Digital" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/85JRzP7K/62363.png",Star Media 
+https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8
+
+#EXTINF:-1 group-title="Indian Digital" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/zGYmTL7C/62369.png", Emperor TV
+https://rtmp.bmlive.net/bms/emperortv/stream.m3u8
+
+#EXTINF:-1 group-title="Indian Digital" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/bY5m4sZ2/63315.png",GTV HD (Indonesia Feed)
+https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/GTVID.m3u8
+
+#EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MNCTV_logo_2015.svg/1920px-MNCTV_logo_2015.svg.png?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=thumbnail",MNC HD (Indonesia Feed)
+https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/MNCID.m3u8
+
+#EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/288Bdwk0/63317.png",RCTI HD (INDONESIA FEED)
+https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/RCTIHD.m3u8
+
+#EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logo_Trans_TV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Trans TV HD (Indonesia Feed)
+https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/TRANSTV.m3u8
+
+#EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/0ytgM9tB/63319.png",Trans 7 HD (Indonesia Feed)
+https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/Trans7.m3u8
