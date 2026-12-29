@@ -3157,78 +3157,76 @@ https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/
 #EXTINF:-1 group-title="Indonesia" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/0ytgM9tB/63319.png",Trans 7 HD (Indonesia Feed)
 https://raw.githubusercontent.com/izzatrashid2028-svg/IzzatIPTV/refs/heads/main/Trans7.m3u8
 
-#EXTM3U
-
-#EXTINF:-1 tvg-id="4seven.uk@SD" tvg-logo="https://i.imgur.com/Fpaxyop.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",4seven (1080p)
+#EXTINF:-1 tvg-id="4seven.uk@SD" tvg-logo="https://i.imgur.com/Fpaxyop.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",4seven (1080p)
 http://94.130.33.171:8089/29/index.m3u8
 
-#EXTINF:-1 tvg-id="5Action.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",5Action (1080p)
+#EXTINF:-1 tvg-id="5Action.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",5Action (1080p)
 http://94.130.33.171:8089/54/index.m3u8
 
-#EXTINF:-1 tvg-id="5STAR.uk@SD" tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",5STAR (1080p)
+#EXTINF:-1 tvg-id="5STAR.uk@SD" tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",5STAR (1080p)
 http://94.130.33.171:8089/31/index.m3u8
 
-#EXTINF:-1 tvg-id="5USA.uk@SD" tvg-logo="https://i.imgur.com/Pi7so2l.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",5USA (1080p)
+#EXTINF:-1 tvg-id="5USA.uk@SD" tvg-logo="https://i.imgur.com/Pi7so2l.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",5USA (1080p)
 http://94.130.33.171:8089/32/index.m3u8
 
-#EXTINF:-1 tvg-id="Challenge.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Challenge (1080p)
+#EXTINF:-1 tvg-id="Challenge.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Challenge (1080p)
 http://94.130.33.171:8089/56/index.m3u8
 
-#EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Channel 4 (United Kingdom) (1080p)
+#EXTINF:-1 tvg-id="Channel4.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Channel 4 (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 
-#EXTINF:-1 tvg-id="Channel5.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Channel 5 (United Kingdom) (1080p)
+#EXTINF:-1 tvg-id="Channel5.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Channel 5 (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 
-#EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Comedy Central (United Kingdom) (720p)
+#EXTINF:-1 tvg-id="ComedyCentral.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Comedy Central (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Discovery Channel (United Kingdom) (720p)
+#EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Discovery Channel (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 
-#EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",DMAX (United Kingdom) (1080p)
+#EXTINF:-1 tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",DMAX (United Kingdom) (1080p)
 http://94.130.33.171:8089/72/index.m3u8
 
-#EXTINF:-1 tvg-id="E4.uk@SD" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",E4 (1080p)
+#EXTINF:-1 tvg-id="E4.uk@SD" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",E4 (1080p)
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV1.uk@London" tvg-logo="https://i.imgur.com/xwPekCF.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",ITV1 (1080p)
+#EXTINF:-1 tvg-id="ITV1.uk@London" tvg-logo="https://i.imgur.com/xwPekCF.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ITV1 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV2.uk@SD" tvg-logo="https://i.imgur.com/2BpUK0W.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",ITV2 (1080p)
+#EXTINF:-1 tvg-id="ITV2.uk@SD" tvg-logo="https://i.imgur.com/2BpUK0W.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ITV2 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV3.uk@SD" tvg-logo="https://i.imgur.com/JuyM2z5.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",ITV3 (1080p)
+#EXTINF:-1 tvg-id="ITV3.uk@SD" tvg-logo="https://i.imgur.com/JuyM2z5.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ITV3 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
-#EXTINF:-1 tvg-id="ITV4.uk@SD" tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",ITV4 (1080p)
+#EXTINF:-1 tvg-id="ITV4.uk@SD" tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",ITV4 (1080p)
 http://94.130.33.171:8089/25/index.m3u8
 
-#EXTINF:-1 tvg-id="More4.uk@SD" tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",More4 (1080p)
+#EXTINF:-1 tvg-id="More4.uk@SD" tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",More4 (1080p)
 http://94.130.33.171:8089/28/index.m3u8
 
-#EXTINF:-1 tvg-id="SkyArts.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Sky Arts (1080p)
+#EXTINF:-1 tvg-id="SkyArts.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Sky Arts (1080p)
 http://94.130.33.171:8089/20/index.m3u8
 
-#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",Sky Mix (1080p)
+#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Sky Mix (1080p)
 http://94.130.33.171:8089/43/index.m3u8
 
-#EXTINF:-1 tvg-id="TrueCrime.uk@SD" tvg-logo="https://i.imgur.com/LK2NFst.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",True Crime (1080p)
+#EXTINF:-1 tvg-id="TrueCrime.uk@SD" tvg-logo="https://i.imgur.com/LK2NFst.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",True Crime (1080p)
 http://94.130.33.171:8089/49/index.m3u8
 
-#EXTINF:-1 tvg-id="UDave.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",U&Dave (1080p)
+#EXTINF:-1 tvg-id="UDave.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",U&Dave (1080p)
 http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="UDrama.uk@SD" tvg-logo="https://i.imgur.com/cGBJx59.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",U&Drama (1080p)
+#EXTINF:-1 tvg-id="UDrama.uk@SD" tvg-logo="https://i.imgur.com/cGBJx59.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",U&Drama (1080p)
 http://94.130.33.171:8089/61/index.m3u8
 
-#EXTINF:-1 tvg-id="UEden.uk@SD" tvg-logo="https://i.imgur.com/K1GKUug.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",U&Eden (1080p)
+#EXTINF:-1 tvg-id="UEden.uk@SD" tvg-logo="https://i.imgur.com/K1GKUug.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",U&Eden (1080p)
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="UW.uk@SD" tvg-logo="https://i.imgur.com/puBkpGj.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",U&W (1080p)
+#EXTINF:-1 tvg-id="UW.uk@SD" tvg-logo="https://i.imgur.com/puBkpGj.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",U&W (1080p)
 http://94.130.33.171:8089/30/index.m3u8
 
-#EXTINF:-1 tvg-id="UYesterday.uk@SD" tvg-logo="https://i.imgur.com/r3pqSHl.png" group-title="United Kingdom" group-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg",U&Yesterday (1080p)
+#EXTINF:-1 tvg-id="UYesterday.uk@SD" tvg-logo="https://i.imgur.com/r3pqSHl.png" group-title="United Kingdom" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",U&Yesterday (1080p)
 http://94.130.33.171:8089/44/index.m3u8
 
 #EXTINF:-1 group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://i.postimg.cc/vBQK46WH/64905.png",FOX ONE
