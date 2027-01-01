@@ -3237,3 +3237,95 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/k5hRyfNc/65749.png" group-title="Indian Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PCN CHANNEL HD
 https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8
+
+#EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Hum TV (720p)
+https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+
+#EXTINF:-1 tvg-id="BolEntertainment.pk@HD" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Bol Entertainment HD (720p)
+https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",A-Plus TV
+https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
+
+#EXTINF:-1 tvg-id="aurLifeHD.pk@SD" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",aurLife HD (614p)
+http://124.109.47.101/hls/stream1.m3u8
+
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-logo="https://i.imgur.com/FqkABWT.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",AVT Khyber (720p)
+https://live.msnetworks.net/avy-khyber/master.m3u8
+
+#EXTINF:-1 tvg-id="HarPalGeo.pk@SD" tvg-logo="https://i.imgur.com/NX3vvAX.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",HarPal Geo (360p)
+https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HumSitaray.pk@SD" tvg-logo="https://i.imgur.com/D0A0eUJ.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Hum Sitaray (480p)
+https://live.msnetworks.net/hum-sitaray/master.m3u8
+
+#EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Hum TV (720p)
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Masala TV
+https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
+
+#EXTINF:-1 tvg-id="MashriqTV.pk@SD" tvg-logo="https://i.imgur.com/8pMiqcp.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Mashriq TV
+https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8
+
+#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Minimax (Pakistan) (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PTVGlobal.pk@SD" tvg-logo="https://i.imgur.com/CWFI3wg.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PTV Global (720p)
+https://live.msnetworks.net/ptv-global/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PTV Home (720p)
+https://live.msnetworks.net/ptv-home/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVNews.pk@SD" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PTV News (720p)
+https://live.msnetworks.net/ptv-news/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PTV Sports (720p)
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="SamaaTV.pk@SD" tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="Pakistan" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Samaa TV (576p)
+https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Ten Sports Pakistan (720p)
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",PTV Sports (720p)
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/8/82/S_Sport_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", S SPORT 1 TR
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvprofil.com/img/kanali-logo/S_Sport_2_TR_logo.png?1758712260" group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", S SPORT 2 TR
+#EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
+#EXTVLCOPT:http-origin=https://mahsunsports.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
+
+#EXTINF:-1 tvg-id="ASports.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports Mix" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",A Sports HD(720p)
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Antv_logo.svg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", ANTV DIGITAL 
+http://202.150.172.34:4000/play/antvdigitalt2
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/3840px-RCTI_logo_2015.svg.png?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", RCTI HD 
+http://202.150.172.34:4000/play/rctihdt2
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/MNCTV_logo_2015.svg?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", MNCTV HD 
+http://202.150.172.34:4000/play/mnctvhdt2
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/GTV_%282017%29.svg/1280px-GTV_%282017%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", GTV HD 
+http://202.150.172.34:4000/play/gtvhdt2
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/INews.png?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png", iNEWS HD 
+http://202.150.172.34:4000/play/inewshdt2
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvYuj_heX1Ldo9XJQ4cRAl0MtLV9vT_Fg77XCgcDsUXQ&s" group-title="Indonesia 2" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,MOJI TV SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
+
+#EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mbdxrn.png" group-title="Z5 Digital (m3u8)" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" ,Zee TV HD (Hindi No Subs)
+https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/Zee_Caf%C3%A9_2025.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Z5 Digital (m3u8)" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Zee Cafe HD
+https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8
