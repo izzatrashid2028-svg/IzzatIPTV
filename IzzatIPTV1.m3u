@@ -3329,3 +3329,6 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/Zee_Caf%C3%A9_2025.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Z5 Digital (m3u8)" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png",Zee Cafe HD
 https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8
+
+#EXTINF:-1 group-title="Z5 Digital (m3u8)" group-logo="https://i.postimg.cc/fTVyc8pH/32925-removebg-preview.png" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mbdxrn.png",Zee TV HD (Mena English Subs)
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
